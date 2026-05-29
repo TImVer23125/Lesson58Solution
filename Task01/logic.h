@@ -1,0 +1,1 @@
+string calculate_avg_mark(int class_A[], int class_B[], int class_C[]);
